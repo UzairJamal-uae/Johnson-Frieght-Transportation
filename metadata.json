@@ -1,0 +1,5 @@
+{
+  "name": "Johnson Freight Transportation LLC",
+  "description": "Premium USA-based logistics brokerage providing full loads, partial loads, IFTA, and factored loads with real-time tracking and a dedicated load board.",
+  "requestFramePermissions": ["geolocation"]
+}
