@@ -1,27 +1,29 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import case1 from "../assets/case1.png";
+import case2 from "../assets/case2.png";
 
 const CASE_STUDIES = [
   {
     id: 1,
-    title: "Nationwide Retail Distribution",
+    title: "Dry Van Freight",
     client: "Global Fashion Brand",
-    description: "Successfully managed a complex distribution network for a major fashion retailer, reducing transit times by 22% through optimized routing and carrier selection.",
-    image: "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&q=80",
+    description: "Use a dry van backed into a warehouse dock. Caption: “Palletized freight, from pickup dock to receiving door.",
+    image: case1,
   },
   {
     id: 2,
-    title: "Temperature-Controlled Logistics",
+    title: "Chemical Freight",
     client: "Fresh Produce Co.",
-    description: "Implemented a 24/7 monitoring system for perishable goods, ensuring 100% compliance with temperature requirements across 5,000+ annual shipments.",
-    image: "https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&q=80",
+    description: "Use chemical drums or totes staged for loading. Caption: “Packaged chemicals and bulk liquid shipments.",
+    image: case2,
   },
   {
     id: 3,
-    title: "Emergency Parts Delivery",
+    title: "Steel & Pipe",
     client: "Auto Manufacturing Inc.",
-    description: "Provided critical expedited services during a supply chain crisis, keeping production lines running and saving the client an estimated $2M in downtime costs.",
+    description: "Use bundled steel pipe secured on a flatbed. Caption: “Open-deck transportation for steel and pipe.",
     image: "https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&q=80",
   },
 ];
@@ -86,10 +88,10 @@ export default function CaseStudies() {
                   </p>
                 </div>
                 
-                <div className="pt-8 border-t border-white/10">
+                {/*<div className="pt-8 border-t border-white/10">
                   <p className="text-sm text-gray-500 uppercase tracking-widest font-bold mb-1">Client</p>
                   <p className="text-white font-bold text-lg">{CASE_STUDIES[current].client}</p>
-                </div>
+                </div>*/}
 
                 <button className="text-blue-500 font-bold flex items-center space-x-2 hover:text-blue-400 transition-colors">
                   <span>Read Full Case Study</span>

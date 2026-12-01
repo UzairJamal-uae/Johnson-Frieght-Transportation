@@ -281,6 +281,7 @@ export default function BookingForm() {
                     <option value="Flatbed">Flatbed</option>
                     <option value="Step Deck">Step Deck</option>
                     <option value="Box Truck">Box Truck</option>
+                    <option value="Box Truck">Sprinter Van</option>
                     <option value="Bulk Liquid Tanker">
                       Bulk Liquid Tanker
                     </option>

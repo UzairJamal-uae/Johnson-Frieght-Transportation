@@ -7,10 +7,13 @@ return (
             <div className="space-y-8">
               <h2 className="text-4xl font-black text-black">What makes us <span className="text-blue-600">Different?</span></h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                Johnson Freight is not just a freight broker, we're a trusted chemical and industrial logistics partner. In chemical and industrial logistics, one mistake can mean costly very high, That's why Johnson Freight goes beyond simply booking loads. We combine deep chemical logistics expertise, hazmat transportation knowledge, rigorous carrier vetting, and a compliance-first approach to ensure every shipment moves safely.
+                Johnson Freight Transportation LLC was founded in Augusta, Georgia, by Devante Johnson after more than 15 years of hands-on experience in logistics. His background spans both sides of the loading dock. He loaded and unloaded trailers in the warehouse, ran local less-than-truckload (LTL) pickup and delivery routes, drove over the road (OTR), hauled flatbed freight, and transported crude oil in the Bakken and Permian. From a multi-stop delivery route to a tanker loading facility, he saw how a decision made before dispatch could shape the rest of a driver’s day.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed">
-                Our team communicates proactively, understands the works as an extension of your business. As we continue our journey toward becoming an asset-based chemical transportation provider, our commitment remains the same: building long-term partnerships that help your operation run with confidence.
+                That experience shapes how Johnson Freight plans each shipment. For bulk chemicals, the team confirms product compatibility, tanker requirements, and what the driver needs to know before entering the plant. Even a few pallets moving LTL deserve the same attention. Knowing whether the receiver has a dock or needs a liftgate can make the difference between a completed delivery and a second trip.
+              </p>
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Johnson Freight brings that same care to the people counting on the load. Shippers have a direct contact who knows what’s moving, has confirmed the details with the carrier, and picks up the phone when plans change. That’s how the company builds long-term relationships, one shipment at a time.
               </p>
               <div className="pt-8 border-t border-gray-100">
                 <p className="font-bold text-black">Devante Johnson</p>
