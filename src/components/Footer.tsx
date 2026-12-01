@@ -30,7 +30,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Leading the way in logistics with over 2 years of dedicated experience. 
+              Leading the way in logistics with over 15+ years of dedicated experience. 
               Providing reliable, efficient, and transparent freight solutions across the USA.
             </p>
             <div className="flex space-x-4">

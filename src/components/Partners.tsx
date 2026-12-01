@@ -23,6 +23,14 @@ const partners = [
     logo: "/images/partners/hca.png",
     position: "right",
   },
+    {
+    id: 4,
+    name: "South Carolina Manufacturers + Commerce",
+    description:
+      "Johnson Freight is proud to be part of the South Carolina Manufacturers for Chemical Distribution, staying connected with industry peers and standards.",
+    logo: "/images/partners/scm.png",
+    position: "left",
+  },
 ];
 
 export default function Partners() {

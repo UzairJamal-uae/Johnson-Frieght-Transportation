@@ -23,7 +23,7 @@ export default function AboutPage() {
             transition={{ delay: 0.1 }}
             className="text-gray-400 max-w-2xl mx-auto text-lg"
           >
-            With over 2 years of dedicated service, Johnson Freight Transportation LLC has evolved from a local vision to a nationwide logistics powerhouse.
+            With over 15+ years of dedicated service, Johnson Freight Transportation LLC has evolved from a local vision to a nationwide logistics powerhouse.
           </motion.p>
         </div>
       </section>

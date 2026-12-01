@@ -24,7 +24,7 @@ const reasons = [
   },
   {
     title: "Expert Team",
-    description: "Over 2 years of industry-leading experience in handling diverse freight requirements.",
+    description: "Over 15+ years of industry-leading experience in handling diverse freight requirements.",
     icon: Award,
   },
   {
