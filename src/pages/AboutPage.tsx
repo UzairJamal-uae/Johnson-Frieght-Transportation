@@ -15,7 +15,7 @@ export default function AboutPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-7xl font-black text-white mb-6"
           >
-            Johnson Freight Transportation
+            About Johnson Freight
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -28,13 +28,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <Stats />
-
       <About />
 
-      <WhyChooseUs />
+      <Stats />
 
-      <Partners/>
+      {/*<WhyChooseUs />
+
+      <Partners/>*/}
 
     </main>
   );

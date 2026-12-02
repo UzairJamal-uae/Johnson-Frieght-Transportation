@@ -3,28 +3,29 @@ import { motion, AnimatePresence } from "motion/react";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import case1 from "../assets/case1.png";
 import case2 from "../assets/case2.png";
+import case3 from "../assets/case3.png";
 
 const CASE_STUDIES = [
   {
     id: 1,
     title: "Dry Van Freight",
     client: "Global Fashion Brand",
-    description: "Use a dry van backed into a warehouse dock. Caption: “Palletized freight, from pickup dock to receiving door.",
+    description: "Palletized freight moving from dock to dock.",
     image: case1,
   },
   {
     id: 2,
     title: "Chemical Freight",
     client: "Fresh Produce Co.",
-    description: "Use chemical drums or totes staged for loading. Caption: “Packaged chemicals and bulk liquid shipments.",
+    description: "Transportation for packaged chemicals and bulk liquids.",
     image: case2,
   },
   {
     id: 3,
-    title: "Steel & Pipe",
+    title: "Port Drayage & ISO Tanks",
     client: "Auto Manufacturing Inc.",
-    description: "Use bundled steel pipe secured on a flatbed. Caption: “Open-deck transportation for steel and pipe.",
-    image: "https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&q=80",
+    description: "ISO tank and container drayage from port pickup through inland delivery.",
+    image: case3,
   },
 ];
 
@@ -91,12 +92,12 @@ export default function CaseStudies() {
                 {/*<div className="pt-8 border-t border-white/10">
                   <p className="text-sm text-gray-500 uppercase tracking-widest font-bold mb-1">Client</p>
                   <p className="text-white font-bold text-lg">{CASE_STUDIES[current].client}</p>
-                </div>*/}
+                </div>
 
                 <button className="text-blue-500 font-bold flex items-center space-x-2 hover:text-blue-400 transition-colors">
                   <span>Read Full Case Study</span>
                   <ChevronRight className="h-4 w-4" />
-                </button>
+                </button>*/}
               </div>
             </motion.div>
           </AnimatePresence>
