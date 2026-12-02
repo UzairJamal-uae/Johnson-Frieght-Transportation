@@ -136,6 +136,12 @@ const partners = [
     shortName: "SCM",
     logo: "/images/partners/scm.png",
   },
+  {
+    id: 4,
+    name: "Society of Cosmetic Chemists",
+    shortName: "SCC",
+    logo: "/images/partners/scc.png",
+  },
 ];
 
 export default function Partners() {
