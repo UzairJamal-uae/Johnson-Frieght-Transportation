@@ -32,5 +32,62 @@
 
       <textarea name="message"></textarea>
     </form>
-  </body>
+
+<!-- Quote Request Form for Netlify Detection -->
+<form
+  name="quote-request"
+  method="POST"
+  data-netlify="true"
+  hidden
+>
+  <input
+    type="hidden"
+    name="form-name"
+    value="quote-request"
+  />
+
+  <input type="text" name="pickup" />
+  <input type="text" name="delivery" />
+
+  <select name="serviceNeeded">
+    <option value="Full Truckload">Full Truckload</option>
+    <option value="LTL">LTL</option>
+    <option value="Port Drayage">Port Drayage</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <select name="equipment">
+    <option value="Dry Van">Dry Van</option>
+    <option value="Reefer">Reefer</option>
+    <option value="Flatbed">Flatbed</option>
+    <option value="Step Deck">Step Deck</option>
+    <option value="Box Truck">Box Truck</option>
+    <option value="Sprinter Van">Sprinter Van</option>
+    <option value="Bulk Liquid Tanker">Bulk Liquid Tanker</option>
+    <option value="ISO Tank">ISO Tank</option>
+    <option value="Container Chassis">Container Chassis</option>
+    <option value="Other / Unsure">Other / Unsure</option>
+  </select>
+
+  <input type="text" name="commodity" />
+  <input type="number" name="weight" />
+  <input type="date" name="date" />
+
+  <select name="hazmat">
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+  </select>
+
+  <input type="checkbox" name="cargoType" value="Tanker" />
+  <input type="checkbox" name="cargoType" value="Hazmat" />
+
+  <input type="text" name="contactName" />
+  <input type="text" name="companyName" />
+  <input type="email" name="email" />
+  <input type="tel" name="phone" />
+
+  <textarea name="shipmentDetails"></textarea>
+</form>
+  
+</body>
 </html>

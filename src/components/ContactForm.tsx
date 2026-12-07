@@ -56,7 +56,7 @@ export default function ContactForm() {
 
   const company = {
     phone: "(833) 970-6211",
-    email: "info@johnsonfreighttransportation.com",
+    email: "devantej@johnsonfreighttransportation.com",
     hours: "Mon - Fri: 8:00 AM - 6:00 PM EST"
   };
 

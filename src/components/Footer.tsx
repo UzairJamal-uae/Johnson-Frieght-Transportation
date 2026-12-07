@@ -6,7 +6,8 @@ export default function Footer() {
     name: "Johnson Freight Transportation",
     owner: "Devante Johnson",
     phone: "(833) 970-6211",
-    email: "info@johnsonfreighttransportation.com",
+    email: "devantej@johnsonfreighttransportation.com",
+    //email: "info@johnsonfreighttransportation.com",
     //address: "--",
   };
 
