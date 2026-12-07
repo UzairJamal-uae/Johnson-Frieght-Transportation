@@ -56,8 +56,8 @@ export default function Footer() {
               <li><Link to="/about" className="text-gray-400 hover:text-blue-400 transition-colors">About Us</Link></li>
               <li><Link to="/services" className="text-gray-400 hover:text-blue-400 transition-colors">Our Services</Link></li>
               <li><Link to="/portfolio" className="text-gray-400 hover:text-blue-400 transition-colors">Portfolio</Link></li>
-              <li><Link to="/shipper-portal" className="text-gray-400 hover:text-blue-400 transition-colors">Shipper Portal</Link></li>
-              <li><Link to="/carrier-portal" className="text-gray-400 hover:text-blue-400 transition-colors">Carrier Portal</Link></li>
+              {/*<li><Link to="/shipper-portal" className="text-gray-400 hover:text-blue-400 transition-colors">Shipper Portal</Link></li>
+              <li><Link to="/carrier-portal" className="text-gray-400 hover:text-blue-400 transition-colors">Carrier Portal</Link></li>*/}
             </ul>
           </div>
 
